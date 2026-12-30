@@ -1,4 +1,18 @@
-CYDKHO1	1
+CYDKHO1	2
+noihinh	Nối Hình	19	2	3805	45f5fa44	Tìm hai hình giống nhau nối được với nhau bằng đường gấp khúc không quá hai lần rẽ. Dọn sạch bảng trước khi hết giờ.
+xepbi	Xếp Bi	20	2	2821	207ad477	Chạm một viên bi rồi chạm ô trống để dời nó tới. Xếp 5 viên cùng màu thẳng hàng thì được xóa. Mỗi lượt có thêm 3 viên mới.
+caukho	Câu Kho Báu	21	2	3074	a9d97944	Móc câu đung đưa dưới thuyền, chạm để thả xuống. Kéo ngọc, rương, vàng lên cho đủ tiền trước khi hết giờ. Đá thì nặng mà rẻ.
+gachroi	Gạch Rơi	22	2	3309	19877537	Kéo ngang để dời gạch, chạm để xoay, vuốt mạnh xuống để thả nhanh. Lấp kín một hàng ngang là hàng đó biến mất.
+phidoi	Phi Đội Sao	23	2	4367	41c8ad60	Kéo ngón tay để lái tàu, tàu tự bắn. Né đạn, bắn hạ từng đợt quái vũ trụ, hứng quà để bắn nhiều tia hơn. Cứ 4 đợt là gặp trùm.
+duaxe	Đua Xe	24	2	2299	1e0a482b	Kéo ngang để lái xe, luồn qua dòng xe cộ và nhặt xu. Càng chạy càng nhanh.
+dapchuot	Đập Chuột	25	2	2496	79b95074	Chuột chũi thò đầu lên thì đập thật nhanh. Đội mũ vàng được nhiều điểm hơn, còn thỏ thì đừng đập nhé.
+bomecung	Mê Cung Bọ Rùa	26	2	3911	bde9f190	Kéo ngón tay về hướng muốn rẽ. Ăn hết hạt trong mê cung, tránh lũ nhện. Ăn hoa thì nhện sợ, đuổi lại được chúng.
+daythung	Đẩy Thùng	27	2	4137	268efd61	Kéo ngón tay để đi, đẩy hết thùng vào chỗ có dấu tròn. Chỉ đẩy được chứ không kéo lại được, lỡ tay thì bấm Lùi. Có 15 màn.
+dautang	Đấu Tăng	28	2	4852	d65f6f9c	Kéo ngón tay để lái xe tăng, giữ tay là xe chạy, xe tự bắn. Giữ lá cờ ở nhà, bắn hạ hết xe địch để qua màn.
+vitqua	Vịt Qua Đường	29	2	2945	417982dc	Chạm để vịt nhảy lên, kéo sang bên để đi ngang, kéo xuống để lùi. Tránh xe, nhảy qua các khúc gỗ để về tới bờ sen.
+oanquan	Ô Ăn Quan	30	1	3785	071f943d	Trò dân gian: chọn một ô của mình rồi chọn hướng rải. Hết quân mà ô kế trống thì ăn ô sau đó. Quan được 10 điểm, hết quan là tàn ván.
+xepbai	Xếp Bài	31	2	4105	82618c5f	Xếp bài một người kinh điển. Kéo lá bài xuống lá lớn hơn một bậc và khác màu, dồn đủ bốn chất từ Át tới Già. Chạm một lá để nó tự về chỗ.
+bia	Bi-a	32	2	3767	f1fed89e	Kéo ngón tay về phía ngược lại hướng muốn đánh rồi thả, kéo càng xa đánh càng mạnh. Cho hết 9 bi vào lỗ với ít cú nhất.
 xepkhoi	Xếp Khối	11	2	4220	6b67d981	Kéo từng khối thả vào bảng. Lấp đầy một hàng hoặc một cột là được xóa. Xóa nhiều hàng liên tiếp được thưởng thêm điểm.
 banbi	Bắn Bi Màu	12	2	4201	14ee61f6	Giữ và kéo để ngắm, thả tay để bắn. Ba viên cùng màu chạm nhau là nổ. Bắn trượt vài lần thì bi tụt xuống thêm một hàng.
 ghepqua	Ghép Quả	16	2	4317	83a7cf36	Kéo một quả sang ô bên cạnh để đổi chỗ. Ba quả giống nhau thẳng hàng là ăn điểm. Đủ điểm trước khi hết lượt thì qua màn.
