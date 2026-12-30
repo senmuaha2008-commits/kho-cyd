@@ -1,0 +1,19 @@
+CYDKHO1	1
+xepkhoi	Xếp Khối	11	2	4220	6b67d981	Kéo từng khối thả vào bảng. Lấp đầy một hàng hoặc một cột là được xóa. Xóa nhiều hàng liên tiếp được thưởng thêm điểm.
+banbi	Bắn Bi Màu	12	2	4201	14ee61f6	Giữ và kéo để ngắm, thả tay để bắn. Ba viên cùng màu chạm nhau là nổ. Bắn trượt vài lần thì bi tụt xuống thêm một hàng.
+ghepqua	Ghép Quả	16	2	4317	83a7cf36	Kéo một quả sang ô bên cạnh để đổi chỗ. Ba quả giống nhau thẳng hàng là ăn điểm. Đủ điểm trước khi hết lượt thì qua màn.
+phagach	Phá Gạch	14	2	3348	defda73f	Kéo ngang để đưa vợt đỡ bóng. Phá hết gạch để sang màn. Hứng quà rơi xuống: vợt dài hoặc thêm bóng.
+bive	Bi Ve	13	2	3427	5dfd9242	Kéo lùi từ viên bi của bạn rồi thả để bắn. Đánh hết bi ra khỏi vòng tròn trước khi hết lượt.
+ongbay	Ong Bay	15	2	2506	044e42a8	Chạm để chú ong vỗ cánh bay lên. Lách qua các khóm hoa, hút mật để thêm điểm.
+bongbang	Bóng Trên Băng	18	2	2857	4805e04d	Kéo vợt xanh để đánh bóng vào khung thành phía trên. Ai ghi 7 bàn trước thì thắng, máy giỏi dần qua từng trận.
+latthe	Lật Thẻ	17	1	2297	379b8bd1	Lật hai thẻ mỗi lần, nhớ chỗ và tìm đủ các cặp giống nhau với số lần lật ít nhất.
+2048	2048	1	1	1891	68f7d06b	Ghép các ô giống nhau cho tới 2048. Vuốt, hoặc chạm vào mép bảng để trượt.
+canhdem	Đêm Canh Trại	9	1	7387	1d2c7e9a	Giữ bếp lửa cháy để kiếm than, nâng cổng, đặt nỏ và chống Bóng Sương phá trại. Qua 10 đêm là thắng, sau đó chơi tiếp không giới hạn.
+capy	Suối Capybara	10	1	5221	288e2676	Mấy bé capybara mở quán bên suối nóng, tự nấu và tự bán lấy xu. Nâng cấp bếp, mở món mới, thuê thêm bé phụ. Chơi thư giãn, không thua, tự lưu.
+ran	Rắn săn mồi	2	1	1575	b87f7af3	Chạm vào phía nào thì rắn rẽ về phía đó. Ăn càng nhiều chạy càng nhanh.
+caro	Cờ caro	3	1	2327	06f5c0a3	Năm quân thẳng hàng là thắng. Đấu với máy hoặc hai người chơi chung.
+domin	Dò mìn	4	1	1964	0a489761	Mở hết ô không có mìn. Bật Cắm cờ để đánh dấu ô nghi có mìn.
+maytinh	Máy tính	5	1	1757	3c91566e	Cộng, trừ, nhân, chia, phần trăm và căn bậc hai. Phím to, dễ bấm.
+doidonvi	Đổi đơn vị	6	1	1951	29da18b5	Đổi km–dặm, kg–pound, độ C–độ F, cm–inch, lít–gallon, m²–feet².
+diem	Đếm điểm	7	1	712	31e3c2f1	Bảng điểm hai đội cho bóng đá, cầu lông, bài bạc vui. Tự nhớ điểm.
+xucxac	Xúc xắc	8	1	1092	fcd96973	Tung một, hai hoặc ba viên xúc xắc, hoặc tung đồng xu.
